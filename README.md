@@ -2,7 +2,7 @@
 
 這是一個基於 **FastAPI** 與 **MongoDB (Beanie)** 構建的高安全性後端專案，專注於身分驗證、權限控管與安全防禦。
 
-## 🚀 技術棧 (Tech Stack)
+##  技術棧 (Tech Stack)
 
 - **程式語言:** Python 3.11+
 - **後端框架:** [FastAPI](https://fastapi.tiangolo.com/)
@@ -13,7 +13,7 @@
 
 ---
 
-## 🛡️ 安全設計特點 (Security Features)
+##  安全設計特點 (Security Features)
 
 1.  **密碼安全**: 使用 `bcrypt` 進行單向雜湊存儲，**絕不儲存明文密碼**。
 2.  **身分驗證 (Authentication)**: 採用 JWT 無狀態驗證方案，支援 Access Token 效期控管。
@@ -28,7 +28,7 @@
 
 ---
 
-## 📁 專案架構 (Project Structure)
+##  專案架構 (Project Structure)
 
 ```text
 secure_user_system/
@@ -51,7 +51,7 @@ secure_user_system/
 
 ---
 
-## 🛠️ 快速開始 (Quick Start)
+##  快速開始 (Quick Start)
 
 ### 1. 準備環境變數檔
 將範例設定複製一份為 `.env`：
@@ -68,11 +68,11 @@ docker-compose up --build
 
 ### 3. 查看自動化 API 文件
 前往下面網址即可直接測試 API（Swagger UI）：
-👉 [http://localhost:8000/docs](http://localhost:8000/docs)
+ [http://localhost:8000/docs](http://localhost:8000/docs)
 
 ---
 
-## 📝 主要 API 介面說明
+##  主要 API 介面說明
 
 | 功能類別 | 請求方法 | 網址路徑 | 權限要求 | 功能描述 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -85,7 +85,7 @@ docker-compose up --build
 
 ---
 
-## 🧪 手動測試建議步驟
+##  手動測試建議步驟
 
 1.  **註冊帳號**: 到 Swagger `/auth/register` 建立一個測試帳號。
 2.  **登入獲取權杖**: 到 `/auth/login` 輸入帳密，複製回傳的 `access_token`。
